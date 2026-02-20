@@ -1,0 +1,22 @@
+{
+  "name": "learn-x402-client",
+  "type": "module",
+  "scripts": {
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "fetch-crypto-price": "bun fetch-crypto-price.ts"
+  },
+  "dependencies": {
+    "@x402/evm": "2.3.1",
+    "@x402/fetch": "2.3.0",
+    "dotenv": "17.3.1",
+    "viem": "2.46.2"
+  },
+  "devDependencies": {
+    "@types/node": "25.3.0",
+    "oxfmt": "0.34.0",
+    "oxlint": "1.49.0"
+  }
+}
